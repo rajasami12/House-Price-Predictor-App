@@ -2,7 +2,7 @@
 
 A beginner-friendly machine learning project that estimates house prices in Pakistan. Choose a city and area, enter the size, bedrooms and bathrooms, and the app gives an instant price estimate based on real [Zameen.com](https://www.zameen.com) listings.
 
-**🔗 Live demo:** [ADD YOUR STREAMLIT LINK HERE](https://share.streamlit.io)
+**🔗 Live demo:** https://house-price-predictor-app-rcxr4gysep9rapd8hbcjqi.streamlit.app/
 
 > AI Lab course project, Department of Software Engineering, Federal Urdu University of Arts, Science and Technology (FUUAST), Islamabad.
 
